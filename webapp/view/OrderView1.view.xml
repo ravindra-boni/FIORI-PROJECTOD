@@ -1,0 +1,70 @@
+<mvc:View
+    controllerName="projectod.controller.OrderView1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Sales Orders">
+  
+        <content>
+
+            <HBox>
+                <Button text="Create" press="onCreate"/>
+                <Button text="Update" press="onUpdate"/>
+  
+                                <Button text="Delete" type="Reject" press="onDelete"/>
+                         
+            </HBox>
+
+            <Table
+                id="salesTable"
+                mode="SingleSelectLeft"
+                items="{/USERDATASet}">
+
+                <columns>
+
+                    <Column>
+                        <Text text="Order Number"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Delivery No"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Order Date"/>
+                    </Column>
+
+                    <Column>
+                        <Text text="Payment Mode"/>
+                    </Column>
+
+                    <!-- <Column>
+                        <Text text="Action"/>
+                    </Column> -->
+
+
+
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+
+                        <cells>
+
+                            <Text text="{Ono}"/>
+                            <Text text="{Delno}"/>
+                            <Text text="{Ddate}"/>
+                            <Text text="{Pm}"/>
+                            
+                        </cells>
+
+                    </ColumnListItem>
+                </items>
+
+            </Table>
+
+        </content>
+
+    </Page>
+
+</mvc:View>
